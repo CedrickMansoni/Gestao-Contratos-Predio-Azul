@@ -1,0 +1,6 @@
+@GC_HostAddress = http://localhost:5228
+
+GET {{GC_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

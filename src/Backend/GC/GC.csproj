@@ -1,0 +1,57 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="10.0.2" />
+    <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.2" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore" Version="10.0.7" />
+    <PackageReference Include="Npgsql.EntityFrameworkCore.PostgreSQL" Version="10.0.1" />
+    <PackageReference Include="Scalar.AspNetCore" Version="2.14.4" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="PA.C01.Api/" />
+    <Folder Include="PA.C02.Infra/" />
+    <Folder Include="PA.C02.Infra/Data/" />
+    <Folder Include="PA.C02.Infra/Repositorios/" />
+    <Folder Include="PA.C02.Infra/Repositorios/E01_Perfil/" />
+    <Folder Include="PA.C02.Infra/Repositorios/E02_Funcionario/" />
+    <Folder Include="PA.C02.Infra/Repositorios/E03_tipo_imovel/" />
+    <Folder Include="PA.C02.Infra/Repositorios/E04_imovel/" />
+    <Folder Include="PA.C02.Infra/Repositorios/E05_inquilino/" />
+    <Folder Include="PA.C02.Infra/Repositorios/E06_solicitacao/" />
+    <Folder Include="PA.C02.Infra/Repositorios/E07_contrato/" />
+    <Folder Include="PA.C02.Infra/Repositorios/E08_sms/" />
+    <Folder Include="PA.C02.Infra/Repositorios/E09_resposta/" />
+    <Folder Include="PA.C02.Infra/Repositorios/E10_foto/" />
+    <Folder Include="PA.C02.Infra/Servico/" />
+    <Folder Include="PA.C02.Infra/Servico/PasswordService/" />
+    <Folder Include="PA.C03.Aplicacao/" />
+    <Folder Include="PA.C03.Aplicacao/CasosUso/" />
+    <Folder Include="PA.C03.Aplicacao/CasosUso/FuncionarioUseCase/" />
+    <Folder Include="PA.C03.Aplicacao/CasosUso/FuncionarioUseCase/Command/" />
+    <Folder Include="PA.C03.Aplicacao/CasosUso/FuncionarioUseCase/DTOs/" />
+    <Folder Include="PA.C03.Aplicacao/CasosUso/FuncionarioUseCase/Queries/" />
+    <Folder Include="PA.C03.Aplicacao/CasosUso/InquilinoUseCase/" />
+    <Folder Include="PA.C03.Aplicacao/CasosUso/Servico/" />
+    <Folder Include="PA.C03.Aplicacao/CasosUso/Servico/IPasswordService/" />
+    <Folder Include="PA.C04.Dominio/" />
+    <Folder Include="PA.C04.Dominio/E01_Perfil/" />
+    <Folder Include="PA.C04.Dominio/E02_Funcionario/" />
+    <Folder Include="PA.C04.Dominio/E03_tipo_imovel/" />
+    <Folder Include="PA.C04.Dominio/E04_imovel/" />
+    <Folder Include="PA.C04.Dominio/E05_inquilino/" />
+    <Folder Include="PA.C04.Dominio/E06_solicitacao/" />
+    <Folder Include="PA.C04.Dominio/E07_contrato/" />
+    <Folder Include="PA.C04.Dominio/E08_sms/" />
+    <Folder Include="PA.C04.Dominio/E09_resposta/" />
+    <Folder Include="PA.C04.Dominio/E10_foto/" />
+    <Folder Include="PA.C04.Dominio/Interfaces/" />
+  </ItemGroup>
+
+</Project>

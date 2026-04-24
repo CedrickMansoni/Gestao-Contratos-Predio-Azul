@@ -1,0 +1,48 @@
+{
+    "name": "predio-azul",
+    "private": true,
+    "version": "0.1.0",
+    "type": "module",
+    "scripts": {
+        "dev": "vite",
+        "build": "tsc -b && vite build",
+        "lint": "eslint .",
+        "preview": "vite preview"
+    },
+    "dependencies": {
+        "@hookform/resolvers": "^3.10.0",
+        "axios": "^1.11.0",
+        "chart.js": "^4.5.0",
+        "jodit-react": "^5.2.19",
+        "js-cookie": "^3.0.5",
+        "leaflet": "^1.9.4",
+        "lucide-react": "^0.516.0",
+        "react": "^19.1.0",
+        "react-dom": "^19.1.0",
+        "react-hook-form": "^7.62.0",
+        "react-is": "^19.2.5",
+        "react-leaflet": "^4.2.1",
+        "react-router-dom": "^7.6.2",
+        "react-toastify": "^11.0.5",
+        "recharts": "^3.2.1",
+        "swiper": "^11.2.10",
+        "zod": "^4.1.5",
+        "zustand": "^5.0.8"
+    },
+    "devDependencies": {
+        "@eslint/js": "^9.25.0",
+        "@tailwindcss/postcss": "^4.1.13",
+        "@types/js-cookie": "^3.0.6",
+        "@types/leaflet": "^1.9.12",
+        "@types/react": "^19.1.0",
+        "@types/react-dom": "^19.1.0",
+        "@vitejs/plugin-react": "^4.4.1",
+        "eslint": "^9.25.0",
+        "globals": "^16.0.0",
+        "postcss": "^8.5.6",
+        "tailwindcss": "^4.1.13",
+        "typescript": "~5.8.3",
+        "typescript-eslint": "^8.30.1",
+        "vite": "^6.3.5"
+    }
+}
